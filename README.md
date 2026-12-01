@@ -12,6 +12,10 @@ RSS：[/feed.xml](https://yum412517-gif.github.io/feed.xml)
 
 ## 2026
 
+**十二月**
+
+- 2026-12-01 [AI 每日精选 | 2026-12-01：有的今天就能用，有的档期写到了明年](https://yum412517-gif.github.io/2026/12/01/ai-daily-digest/)：昨天还停在传闻里的格密码话题，今天有了官方评估：Anthropic 公开了理论论文，CIRG 同日给出初步判断，Cloudflare 上午又写了一句 post-quantum cryptography is still safe。模型这边，档期并不一样。阶跃星辰的官方页写 today releasing Step 5，API 今天就能调；英伟达在华盛顿 GTC 的新闻稿里，把 Nemotron 4 Super 写成了 2027 年初。Amodei 的个人长文则把下一代模型的预训练主动推迟到 1 月。Cursor 桌面应用改名为 Grok Build。观点是有的今天就能用，有的档期写到了明年。
+
 **十一月**
 
 - 2026-11-30 [AI 每日精选 | 2026-11-30：模型没换代，入口在搬家](https://yum412517-gif.github.io/2026/11/30/ai-daily-digest/)：今天欧美和国内大厂的官方栏仍然没有新的旗舰模型。要写的是入口在搬家：AWS 给 Quick 加了文档、表格和幻灯片，腾讯把 Chatterfly 语音助手放到了四端，字节的 TRAE 宝把任务交给云端电脑，科技部则发了一份机器人研发的伦理指引。YC 是昨晚已经记过的 Strac。观点是模型没换代，入口在搬家。
