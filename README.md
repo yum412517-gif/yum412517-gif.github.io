@@ -14,6 +14,7 @@ RSS：[/feed.xml](https://yum412517-gif.github.io/feed.xml)
 
 **十二月**
 
+- 2026-12-02 [AI 每日精选 | 2026-12-02：有的今天就能下，有的还要申请，有的地区还进不去](https://yum412517-gif.github.io/2026/12/02/ai-daily-digest/)：亚马逊在北京时间今天凌晨前后发布了开源权重模型 Ergo，也上了 Amazon Bedrock，同一条官方稿写明 Amazon Ergo is not available in China。OpenAI 把 Daybreak 的 GPT-6 Cyber、Sol、Luna 向符合条件的客户在 Bedrock 开放，但要先申请，GPT-6.2 Cyber 只写了 coming soon。Claude Managed Agents 是 preview。英伟达 Vera Rubin 驱动的 EC2 实例则是 GA。研究这边，DeepMind 开源了 CellGemma，Ai2 开源了 DR Tulu 2；小米机器人的官方页把 Xiaomi-Robotics-U1 写在 12 月 2 日，公开仓库的初始提交其实是昨天下午。观点是有的今天就能下，有的还要申请，有的地区还进不去。
 - 2026-12-01 [AI 每日精选 | 2026-12-01：有的今天就能用，有的档期写到了明年](https://yum412517-gif.github.io/2026/12/01/ai-daily-digest/)：昨天还停在传闻里的格密码话题，今天有了官方评估：Anthropic 公开了理论论文，CIRG 同日给出初步判断，Cloudflare 上午又写了一句 post-quantum cryptography is still safe。模型这边，档期并不一样。阶跃星辰的官方页写 today releasing Step 5，API 今天就能调；英伟达在华盛顿 GTC 的新闻稿里，把 Nemotron 4 Super 写成了 2027 年初。Amodei 的个人长文则把下一代模型的预训练主动推迟到 1 月。Cursor 桌面应用改名为 Grok Build。观点是有的今天就能用，有的档期写到了明年。
 
 **十一月**
